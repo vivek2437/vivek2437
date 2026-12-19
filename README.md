@@ -9,7 +9,7 @@ Hi, I’m Vivek Nayi<br><br> <br>passionate about AI, machine learning, and back
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 # 📊 GitHub Stats:
-![Vivek's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=vivek2437&show_icons=true&count_private=true&theme=radical)
+![Vivek's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=vivek2437&show_icons=true&count_private=true&theme=matrix)
 
 ![trophy](https://github-profile-repo.vercel.app/?username=vivek2437&theme=matrix)
 
