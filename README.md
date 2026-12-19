@@ -15,6 +15,9 @@ Hi, I’m Vivek Nayi<br><br> <br>passionate about AI, machine learning, and back
 
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=vivek2437&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+# 📊 GitHub Activity:
+[![Vivek's github activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=vivek2437&theme=high-contrast)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
