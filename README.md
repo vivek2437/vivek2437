@@ -11,14 +11,7 @@ Hi, I’m Vivek Nayi<br><br> <br>passionate about AI, machine learning, and back
 # 📊 GitHub Stats:
 ![Vivek's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=vivek2437&show_icons=true&count_private=true&theme=radical)
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=ryo-ma&theme=matrix)](https://github.com/ryo-ma/github-profile-trophy)
-
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=vivek2437&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=vivek2437&theme=dark&no-frame=false&no-bg=false&margin-w=4)
-
-![Vivek's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=vivek2437&theme=radical)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
